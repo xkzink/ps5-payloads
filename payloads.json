@@ -16,41 +16,41 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v13.0.20.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.20/ps5upload-13.0.20.elf",
+      "filename": "ps5upload_v13.0.22.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.20/ps5upload-13.0.20.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf",
       "description": "A PS5 payload for resumable uploads, package installation, file management, and console control with PS5 Upload.",
-      "last_update": "2026-12-02",
-      "version": "v13.0.20",
+      "last_update": "2026-12-03",
+      "version": "v13.0.22",
       "category": "Latest",
-      "checksum": "17f5f2f439c4590dc16b28c51341f553c98e281dfb4afedbc4fea383b9279b1f"
+      "checksum": "834b5c2d94eca9d38857a42d5d869de43b77f940e3672df3e2846af3f9642e99"
     },
     {
       "id": "vi-patch",
       "name": "VI-Patch",
-      "filename": "vi-patch_v1.9.1.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
+      "filename": "vi-patch_v1.9.2.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
       "description": "Frame rate, resolution, and weather patches for Grand Theft Auto VI on PS5 (PPSA38500, game version 01.002.001).",
-      "last_update": "2026-12-02",
-      "version": "v1.9.1",
+      "last_update": "2026-12-03",
+      "version": "v1.9.2",
       "category": "Latest",
-      "checksum": "38334bccd19fa12fe86b430b41873c0c635ec558c51f3ff53f03a487fa48eb2b"
+      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05"
     },
     {
       "id": "kstuff-ng",
       "name": "Kstuff-ng",
-      "filename": "kstuff-ng_v1.02.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "filename": "kstuff-ng_v1.03.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
       "description": "Adds FPKG support for jailbroken PS5 consoles.",
-      "last_update": "2026-12-02",
-      "version": "v1.02",
+      "last_update": "2026-12-03",
+      "version": "v1.03",
       "category": "Latest",
-      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c"
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
     }
   ]
 }
