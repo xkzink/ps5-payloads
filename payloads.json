@@ -16,15 +16,15 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v13.0.22.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf",
+      "filename": "ps5upload_v13.1.2.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
       "description": "A PS5 payload for resumable uploads, package installation, file management, and console control with PS5 Upload.",
-      "last_update": "2026-12-03",
-      "version": "v13.0.22",
+      "last_update": "2026-12-04",
+      "version": "v13.1.2",
       "category": "Latest",
-      "checksum": "834b5c2d94eca9d38857a42d5d869de43b77f940e3672df3e2846af3f9642e99"
+      "checksum": "c41363867c04f2e7e0bc269085c4deb5013f086859381b13fa2eee399e3f6fcc"
     },
     {
       "id": "vi-patch",
